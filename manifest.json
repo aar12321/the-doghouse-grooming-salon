@@ -1,0 +1,37 @@
+{
+  "business": "The Doghouse Grooming Salon",
+  "vertical": "pet",
+  "category": "Pet groomer",
+  "city": "Indianapolis IN",
+  "slug": "the-doghouse-grooming-salon",
+  "art_direction": "Sky blue pet care; friendly rounded sans",
+  "theme_key": "sky-paw",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#142028",
+    "paper": "#F5FAFC",
+    "accent": "#2B9EB3",
+    "secondary": "#F4A261"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(317) 356-3647",
+    "address": "7135 Southeastern Ave, Indianapolis IN 46239",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
